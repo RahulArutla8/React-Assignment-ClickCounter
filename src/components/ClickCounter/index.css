@@ -1,0 +1,29 @@
+/* Write your CSS here */
+.bg-container {
+  background-color: #f1f5f8;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.heading {
+  color: #2d3a35;
+  font-size: 46px;
+  text-align: center;
+}
+.count {
+  color: #c20a72;
+}
+
+.description {
+  color: #2d3a35;
+  font-size: 20px;
+}
+.button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 5px;
+}
